@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<officials>
+  <official>
+    <name>Carolyn Riggle</name>
+    <title>Mayor</title>
+    <contact>criggle@delawareohio.net</contact>
+  </official>
+  <official>
+    <name>Kent Shafer</name>
+    <title>Vice Mayor</title>
+    <contact>kshafer@delawareohio.net</contact>
+  </official>
+  <official>
+    <name>Caitlin Frazier</name>
+    <title>Council Member At-Large</title>
+    <contact>cfrazier@delawareohio.net</contact>
+  </official>
+  <official>
+    <name>Linsey Griffith</name>
+    <title>Council Member - Ward 1</title>
+    <contact>lgriffith@delawareohio.net</contact>
+  </official>
+  <official>
+    <name>Adam Haynes</name>
+    <title>Council Member - Ward 2</title>
+    <contact>ahaynes@delawareohio.net</contact>
+  </official>
+  <official>
+    <name>Cory Hoffman</name>
+    <title>Council Member - Ward 3</title>
+    <contact>choffman@delawareohio.net</contact>
+  </official>
+  <official>
+    <name>Kevin Rider</name>
+    <title>Council Member - Ward 4</title>
+    <contact>krider@delawareohio.net</contact>
+</officials>

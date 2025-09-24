@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"name":"Selby Stadium","description":"Home of the Ohio Wesleyan Battling Bishops"},"geometry":{"type":"Point","coordinates":[-83.063545,40.296462]}},
+    {"type":"Feature","properties":{"name":"Elliot Hall","description":"Original building on Ohio Wesleyan's campus"},"geometry":{"type":"Point","coordinates":[-83.06630,40.29592]}},
+    {"type":"Feature","properties":{"name":"Phi Gamma Delta","desc":"My home for three years during undergrad"},"geometry":{"type":"Point","coordinates":[-83.07825,40.29669]}},
+    {"type":"Feature","properties":{"name":"Little Brown Jug Race Track","desc":"Home of the annual harness race since 1946"},"geometry":{"type":"Point","coordinates":[-83.07515,40.31690]}},
+    {"type":"Feature","properties":{"name":"Delaware City Hall","desc":"Delaware's government center"},"geometry":{"type":"Point","coordinates":[-83.06753,40.29854]}},
+    {"type":"Feature","properties":{"name":"Delaware County Court House","desc":"County government center"}, "geometry":{"type": "Point", "coordinates":[-83.06686,40.30253]}},
+    {"type":"Feature","properties":{"name":"Hamilton-Williams Campus Center","desc":"Campus center for Ohio Wesleyan"},"geometry":{"type":"Point","coordinates":[-83.06975,40.29665]}},
+    {"type":"Feature","properties":{"name":"The Backstretch","desc":"My favorite restaurant and bar in Delaware"},"geometry":{"type":"Point","coordinates":[-83.06808,40.29832]}},
+    {"type":"Feature","properties":{"name":"Mingo Park","desc":"Delware's largest city park"},"geometry":{"type":"Point","coordinates":[-83.06071,40.30653]}},
+    {"type":"Feature","properties":{"name":"Welch Hall","desc":"The OWU dorm where I lived my freshman year"},"geometry":{"type":"Point","coordinates":[-83.07447,40.29730]}}
+  ]
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<events>
+  <event>
+    <name>Delaware County Fair</name>
+    <date>2025-07-09</date>
+    <description>Annual county fair with exhibitions and rides.</description>
+  </event>
+  <event>
+    <name>Main Street Festival</name>
+    <date>2025-09-14</date>
+    <description>Street music, food vendors, and local artisans.</description>
+  </event>
+  <event>
+    <name>Little Brown Jug</name>
+    <date>2025-09-18</date>
+    <description>One of the most prestigious harness races in the U.S.</description>
+  </event>
+</events>

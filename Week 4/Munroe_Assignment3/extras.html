@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Extras — Delaware, Ohio: My College Town</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Personnel and Events</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">Features</a>
+      <a href="extras.html">Personnel and Events</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <div id="gallery" style="display: flex; justify-content: center; align-items: center; gap: 16px;">
+
+      </div>
+      <script>
+      fetch('data/gallery.json')
+        .then(response => {
+          if (!response.ok) throw new Error('Network response was not ok');
+          return response.json();
+        })
+        .then(data => {
+          const galleryDiv = document.getElementById('gallery');
+          galleryDiv.innerHTML = '';
+          const images = data.images || [];
+          images.forEach(item => {
+            const imageElem = document.createElement('img');
+            imageElem.src = item;
+            imageElem.alt = 'Gallery image';
+            imageElem.height = 200;
+            imageElem.style.objectFit = 'cover';
+            imageElem.loading = 'lazy';
+            galleryDiv.appendChild(imageElem);
+          });
+        })
+        .catch(() => {
+          document.getElementById('gallery').textContent = 'Failed to load gallery images.';
+        });
+      </script>
+    </section>
+    <section>
+      <h2>City Officials</h2>
+      <ul id="officials-list">Loading city officials…</ul>
+      <script>
+      fetch('data/officials.xml')
+      .then(response => response.text())
+      .then(str => (new window.DOMParser()).parseFromString(str, "text/xml"))
+      .then(data => {
+      const officials = data.getElementsByTagName('official');
+      const list = document.getElementById('officials-list');
+      list.innerHTML = '';
+      for (let i = 0; i < officials.length; i++) {
+        const name = officials[i].getElementsByTagName('name')[0]?.textContent || 'Unknown';
+        const title = officials[i].getElementsByTagName('title')[0]?.textContent || '';
+        const contact = officials[i].getElementsByTagName('contact')[0]?.textContent || '';
+        let contactHtml = '';
+        if (contact) {
+        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) {
+          contactHtml = `<br><em>Contact:</em> <a href="mailto:${contact}">${contact}</a>`;
+        } else {
+          contactHtml = `<br><em>Contact:</em> ${contact}`;
+        }
+        }
+        const li = document.createElement('li');
+        li.innerHTML = `<strong>${name}</strong> ${title ? '- ' + title : ''}${contactHtml}`;
+        list.appendChild(li);
+      }
+      if (officials.length === 0) {
+        list.textContent = 'No officials found.';
+      }
+      })
+      .catch(() => {
+      document.getElementById('officials-list').textContent = 'Failed to load city officials.';
+      });
+      </script>
+    </section>
+    <section>
+      <h2>Map of City Council Districts</h2>
+      <h3><a href="https://codgis.maps.arcgis.com/apps/instant/lookup/index.html?appid=8454f53bb0c84a4d88597c80b9c2c255" target="_blank" rel="noopener">View Map</a></h3>
+    </section>
+    <section>
+    <h2>Main Street Delaware Activities Calendar</h2>
+    <div id="calendar-container">
+      <div id="calendar-fallback">
+        Loading calendar…
+      </div>
+    </div>
+    <script>
+      window.addEventListener('DOMContentLoaded', function() {
+        const container = document.getElementById('calendar-container');
+        const fallback = document.getElementById('calendar-fallback');
+        const iframe = document.createElement('iframe');
+        iframe.src = "https://www.mainstreetdelaware.com/events/";
+        iframe.width = "100%";
+        iframe.style.height = "600px";
+        iframe.style.border = "none";
+        iframe.title = "Public Events Calendar";
+        iframe.onload = function() {
+          fallback.style.display = 'none';
+        };
+        iframe.onerror = function() {
+          fallback.innerHTML = '<span style="font-size:2em; color:#d32f2f; margin-right:12px;">&#9888;</span> Failed to load calendar. <a href="https://www.mainstreetdelaware.com/events/" target="_blank" rel="noopener">Click here to view the calendar directly.</a>';
+          fallback.style.background = '#ffeaea';
+        };
+        container.appendChild(iframe);
+      });
+    </script>
+</section>
+  </main>
+  <footer>Jonathan Munroe - Assignment 3 - GIST 5300</footer>
+  <script src="js/main.js"></script>
+</html>

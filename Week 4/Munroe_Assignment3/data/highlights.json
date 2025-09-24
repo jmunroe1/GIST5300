@@ -1,0 +1,41 @@
+[{
+  "title":"Selby Stadium",
+  "desc":"Home of the Ohio Wesleyan Battling Bishops.",
+  "coords":[40.296462,-83.063545]
+},{
+  "title":"Elliot Hall",
+  "desc":"Original building on Ohio Wesleyan's campus.",
+  "coords":[40.29592,-83.06630]
+},{
+  "title":"Phi Gamma Delta",
+  "desc":"My home for three years during undergrad.",
+  "coords":[40.29669,-83.07825]
+},{
+  "title":"Little Brown Jug Race Track",
+  "desc":"Home of the annual harness race since 1946.",
+  "coords":[40.31690,-83.07515]
+},{
+  "title":"Delaware City Hall",
+  "desc":"Delaware's government center.",
+  "coords":[40.29854,-83.06753]
+},{
+    "title":"Delaware County Court House",
+    "desc":"County government center",
+    "coords":[40.30253,-83.06686]
+},{
+    "title":"Hamilton Williams Campus Center",
+    "desc":"Campus center for Ohio Wesleyan",
+    "coords":[40.29665,-83.06975]
+},{
+  "title":"The Backstretch",
+    "desc":"My favorite restaurant and bar in Delaware",
+    "coords":[40.29665,-83.06975]
+},{
+    "title":"Mingo Park",
+    "desc":"Delaware's largest city park",
+    "coords":[40.30653,-83.06071]
+},{
+  "title":"Welch Hall",
+    "desc":"The OWU dorm where I lived my freshman year",
+    "coords":[40.29730,-83.07447]
+}]
